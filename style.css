@@ -390,6 +390,10 @@ img {
 
 .references-list p {
     margin-bottom: 15px;
+    color: #118ab2;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+    text-decoration: none;
 }
 
 .references-list a {
