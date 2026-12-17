@@ -12,7 +12,7 @@ function toggleMenu() {
 document.querySelectorAll(".nav-links a").forEach(function(link) {
     link.addEventListener("click", function() {
         const navLinks = document.getElementById("navLinks");
-
+        
         if (navLinks) {
             navLinks.classList.remove("active");
         }
