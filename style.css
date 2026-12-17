@@ -159,37 +159,27 @@ header {
     text-align: center;
     color: #64748b;
 }
-.section-summary {
+.survey-summary {
     display: inline-block;
     padding: 12px 24px;
     background: #f4f9fc;
-    font-family: Arial, sans-serif;
     cursor: pointer;
-  }
+}
 
-  .section-summary h3 {
-    margin: 0;
-    font-size: 16px;
-    color: #0b2e44;
-  }
-
-  .section-summary ol {
+.survey-summary .section-summary {
     max-height: 0;
     opacity: 0;
     overflow: hidden;
     margin: 0;
-    padding-left: 20px;
-    color: #66788a;
-    font-weight: bold;
-    line-height: 1.8;
     transition: max-height 0.3s ease, opacity 0.3s ease;
-  }
+}
 
-  .section-summary:hover ol,
-  .section-summary:focus-within ol {
-    max-height: 500px;
+.survey-summary:hover .section-summary,
+.survey-summary:focus-within .section-summary {
+    max-height: 100px;
     opacity: 1;
-  }
+    margin: 6px 0;
+}
 .overview,
 .pioneers-section,
 .survey-section,
