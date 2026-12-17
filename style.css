@@ -159,7 +159,11 @@ header {
     text-align: center;
     color: #64748b;
 }
-
+.section-summary {
+    max-width: 850px;
+    text-align: center;
+    color: #64748b;
+}
 .overview,
 .pioneers-section,
 .survey-section,
