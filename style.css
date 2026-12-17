@@ -1,1 +1,530 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f9fc;
+    color: #263746;
+    line-height: 1.6;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+
+header {
+    background-color: #073b4c;
+    color: white;
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #06d6a0;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    color: #06d6a0;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(135deg, #073b4c, #118ab2);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.tagline {
+    color: #06d6a0;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #06d6a0;
+}
+
+.hero p:not(.tagline) {
+    font-size: 19px;
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #06d6a0;
+    color: #073b4c;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+
+
+.section {
+    padding: 70px 8%;
+}
+
+.section h2 {
+    color: #073b4c;
+    font-size: 32px;
+    text-align: center;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+    color: #64748b;
+}
+
+.overview,
+.pioneers-section,
+.survey-section,
+.members-section {
+    background-color: white;
+}
+
+.history-section,
+.benefits-section,
+.topics-section,
+.quiz-section,
+.references-section {
+    background-color: #e8f5f9;
+}
+
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(7, 59, 76, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(7, 59, 76, 0.13);
+}
+
+.card h3 {
+    color: #118ab2;
+    margin-bottom: 12px;
+}
+
+.topic-card {
+    height: 100%;
+}
+
+.member-card {
+    background-color: #f4f9fc;
+    text-align: center;
+}
+
+.member-card h3 {
+    color: #073b4c;
+    margin-bottom: 8px;
+}
+
+.member-card p {
+    color: #64748b;
+}
+img {
+    width: 100%;
+    max-width: 300px;           
+    aspect-ratio: 1 / 1;         
+    height: auto;
+    object-fit: cover;           
+    object-position: center top; 
+    border-radius: 50%;         
+    display: block;
+    margin: 0 auto 16px;        
+}
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(7, 59, 76, 0.08);
+}
+
+.data-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.data-table th {
+    background-color: #073b4c;
+    color: white;
+    padding: 16px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.data-table td {
+    padding: 15px;
+    border-bottom: 1px solid #dce7ed;
+    vertical-align: top;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f4f9fc;
+}
+
+.data-table tbody tr:hover {
+    background-color: #e8f5f9;
+}
+
+.category {
+    display: inline-block;
+    padding: 4px 11px;
+    margin-top: 6px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+
+.category.healthtech {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.category.combined {
+    background-color: #f3e8ff;
+    color: #7e22ce;
+}
+
+
+
+.survey-form {
+    max-width: 650px;
+    margin: 30px auto 0;
+    background-color: #f4f9fc;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(7, 59, 76, 0.08);
+}
+
+.survey-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #073b4c;
+}
+
+.survey-form input,
+.survey-form select,
+.survey-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.survey-form textarea {
+    resize: vertical;
+}
+
+.survey-form input:focus,
+.survey-form select:focus,
+.survey-form textarea:focus {
+    outline: none;
+    border-color: #118ab2;
+    box-shadow: 0 0 5px rgba(17, 138, 178, 0.3);
+}
+
+.survey-form .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.form-message {
+    text-align: center;
+    margin-top: 20px;
+    color: #087f5b;
+    font-weight: bold;
+}
+
+
+
+#quizForm {
+    max-width: 850px;
+    margin: 30px auto 0;
+}
+
+.question {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(7, 59, 76, 0.07);
+}
+
+.question h3 {
+    color: #073b4c;
+    margin-bottom: 15px;
+}
+
+.question label {
+    display: block;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.question input {
+    margin-right: 8px;
+    accent-color: #118ab2;
+}
+
+.quiz-result {
+    max-width: 850px;
+    margin: 20px auto 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #073b4c;
+}
+.references-list {
+    max-width: 900px;
+    margin: 25px auto 0;
+}
+
+.references-list p {
+    margin-bottom: 15px;
+}
+
+.references-list a {
+    color: #118ab2;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.references-list a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    background-color: #073b4c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+@media screen and (max-width: 1000px) {
+    header {
+        padding: 15px 4%;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        align-items: center;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        margin-top: 15px;
+        background-color: #073b4c;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px 5px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p:not(.tagline) {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .survey-form {
+        padding: 20px;
+    }
+
+    .data-table {
+        min-width: 700px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero p:not(.tagline) {
+        font-size: 15px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .survey-form {
+        padding: 18px;
+    }
+
+    .question {
+        padding: 18px;
+    }
+}
